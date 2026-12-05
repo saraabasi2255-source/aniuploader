@@ -1,5 +1,35 @@
 [
   {
+    "id": 494,
+    "name": "Black Clover S2",
+    "title": "[@NivaroSub] Black Clover S2 - E10 [720p]",
+    "caption": "[@NivaroSub] Black Clover S2 - E10 [720p].mkv",
+    "ext": "mkv",
+    "category": "video",
+    "ep": 10,
+    "season": 2,
+    "type": "document",
+    "files": 1,
+    "date": "2026-12-05 19:32:39",
+    "archive_link": "https://t.me/c/2737353383/1287",
+    "bot_link": "https://t.me/NivaroSubbot?start=p_494"
+  },
+  {
+    "id": 493,
+    "name": "Black Clover S2",
+    "title": "[@NivaroSub] Black Clover S2 - E10 [Fa]",
+    "caption": "[@NivaroSub] Black Clover S2 - E10 [Fa].zip",
+    "ext": "zip",
+    "category": "subtitle",
+    "ep": 10,
+    "season": 2,
+    "type": "document",
+    "files": 1,
+    "date": "2026-12-05 18:43:11",
+    "archive_link": "https://t.me/c/2737353383/1286",
+    "bot_link": "https://t.me/NivaroSubbot?start=p_493"
+  },
+  {
     "id": 492,
     "name": "The Apothecary Diaries S3",
     "title": "[@NivaroSub] The Apothecary Diaries S03E10 [720p]",
