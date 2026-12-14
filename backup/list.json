@@ -1,5 +1,35 @@
 [
   {
+    "id": 544,
+    "name": "Overgeared",
+    "title": "[@NivaroSub] Overgeared - S01E01~12 [Fa]",
+    "caption": "[@NivaroSub] Overgeared - S01E01~12 [Fa].zip",
+    "ext": "zip",
+    "category": "subtitle",
+    "ep": 1,
+    "season": 1,
+    "type": "document",
+    "files": 1,
+    "date": "2026-12-14 06:18:08",
+    "archive_link": "https://t.me/c/2737353383/1337",
+    "bot_link": "https://t.me/NivaroSubbot?start=p_544"
+  },
+  {
+    "id": 543,
+    "name": "Overgeared",
+    "title": "[@NivaroSub] Overgeared - S01E12 [Fa]",
+    "caption": "[@NivaroSub] Overgeared - S01E12 [Fa].ass",
+    "ext": "ass",
+    "category": "subtitle",
+    "ep": 12,
+    "season": 1,
+    "type": "document",
+    "files": 1,
+    "date": "2026-12-14 06:15:00",
+    "archive_link": "https://t.me/c/2737353383/1336",
+    "bot_link": "https://t.me/NivaroSubbot?start=p_543"
+  },
+  {
     "id": 542,
     "name": "Black Clover S2",
     "title": "[@NivaroSub] Black Clover S2 - E11 [720p]",
